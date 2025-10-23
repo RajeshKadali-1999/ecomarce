@@ -1,0 +1,10 @@
+com\example\auth\config\SecurityConfig.class
+com\example\auth\domain\UserEntity.class
+com\example\auth\repo\UserRepository.class
+com\example\auth\domain\AppUser$AppUserBuilder.class
+com\example\auth\web\AuthController.class
+com\example\auth\web\AuthController$AuthRequest.class
+com\example\auth\AuthServiceApplication.class
+com\example\auth\domain\AppUser.class
+com\example\auth\service\JpaUserDetailsService.class
+com\example\auth\security\JwtService.class

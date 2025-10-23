@@ -1,0 +1,4 @@
+com\example\common\events\OrderPlacedEvent$Item.class
+com\example\common\events\OrderPlacedEvent$OrderPlacedEventBuilder.class
+com\example\common\events\OrderPlacedEvent$Item$ItemBuilder.class
+com\example\common\events\OrderPlacedEvent.class

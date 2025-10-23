@@ -1,0 +1,22 @@
+server:
+  port: 8083
+spring:
+  application:
+    name: inventory-service
+  kafka:
+    bootstrap-servers: localhost:9092
+
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/student
+    username: root
+    password: Rajesh@311
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update           # use 'validate' in prod after first run
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: false
+    

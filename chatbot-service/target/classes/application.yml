@@ -1,0 +1,8 @@
+server:
+  port: 8090
+
+chatgpt:
+  api:
+    base-url: https://api.openai.com/v1
+    model: gpt-3.5-turbo
+    key: sk-xxxxxxxxxxxxxxxxxxxxxxxx

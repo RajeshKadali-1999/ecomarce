@@ -1,0 +1,3 @@
+com\example\gateway\security\JwtAuthenticationWebFilter.class
+com\example\gateway\config\GatewaySecurityConfig.class
+com\example\gateway\ApiGatewayApplication.class

@@ -1,0 +1,3 @@
+com\example\notification\NotificationServiceApplication.class
+com\example\notification\config\KafkaConfig.class
+com\example\notification\service\NotificationConsumer.class
